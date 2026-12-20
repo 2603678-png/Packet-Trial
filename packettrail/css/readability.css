@@ -1,0 +1,13 @@
+body{font-size:16px}:root[data-theme="dark"]{--mu:#b4c6dd}small,.mu,.cap,.legend{font-size:max(13px,.875rem)}
+.card,.pnl,button,input,select{border-radius:10px}button.p{background:var(--p);color:#04101c;border-color:var(--p);font-weight:700}
+.pt-cont{display:block;width:100%;padding:18px;margin-bottom:12px;font:700 18px system-ui;text-align:left;border:0;cursor:pointer;color:#04101c;background:linear-gradient(90deg,var(--p),var(--s))}
+.pt-steps{display:flex;gap:8px;margin-bottom:10px}.pt-steps button{flex:1;padding:10px;background:var(--card);color:var(--tx);border:1px solid var(--bd);cursor:pointer}
+.pt-steps button.on{border-color:var(--p);background:color-mix(in srgb,var(--p) 13%,transparent);font-weight:700}
+.pt-full{position:fixed!important;inset:0;z-index:9000;margin:0!important;overflow:auto;background:var(--bg0)!important;backdrop-filter:none!important;padding:calc(14px + env(safe-area-inset-top,0px)) 14px calc(14px + env(safe-area-inset-bottom,0px))!important}
+.pt-full svg{max-height:80vh;width:100%}
+#pt-info{position:fixed;right:0;top:0;bottom:0;width:min(300px,85vw);z-index:9100;background:var(--sur);border-left:2px solid var(--p);padding:calc(18px + env(safe-area-inset-top,0px)) 18px 18px;overflow:auto;color:#e6edf7}
+.pt-pk{position:fixed;width:16px;height:16px;margin:-8px;border-radius:5px;background:#fbbf24;box-shadow:0 0 16px #fbbf24;z-index:9001;pointer-events:none}
+#pt-wire,#pt-cur{position:fixed;left:0;top:0;width:100vw;height:100vh;pointer-events:none}#pt-wire{z-index:9050}#pt-cur{z-index:10000}
+#lbtb button[data-a]{cursor:grab;touch-action:none}
+@media(max-width:700px){#side{position:fixed!important;left:0;right:0;bottom:0;top:auto!important;width:auto!important;height:auto!important;display:flex!important;flex-direction:row!important;overflow-x:auto;z-index:8000;background:var(--sur);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
+#side button{flex:0 0 auto;white-space:nowrap;width:auto}#side .pt-logo{display:none}.app{display:block!important;padding-bottom:80px}table{display:block;overflow-x:auto}.pt-steps{flex-direction:column}}

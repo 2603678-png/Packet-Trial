@@ -1,0 +1,3 @@
+(function(){const r=document.documentElement,sel=document.createElement('select');sel.id='pt-pal';sel.setAttribute('aria-label','Color theme');sel.innerHTML='<option value="graphite">🎨 Graphite and Teal</option><option value="violet">🎨 Midnight Violet</option><option value="matrix">🎨 Matrix Green</option><option value="ocean">🎨 Ocean Blue</option><option value="amber">🎨 Sunset Amber</option>';
+const use=v=>{r.dataset.pal=v;r.dataset.theme='dark';sel.value=v;store.set('pal2',v)};
+sel.onchange=()=>use(sel.value);$('th').before(sel);const v=store.get('pal2','graphite');use(['graphite', 'violet', 'matrix', 'ocean', 'amber'].includes(v)?v:'graphite')})();

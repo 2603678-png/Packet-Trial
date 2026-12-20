@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# PacketTrail is a static HTML/CSS/JS site with no build step.
+# The site lives in the packettrail/ folder, so publish that folder as-is.
+[build]
+  publish = "packettrail"
+  command = ""
